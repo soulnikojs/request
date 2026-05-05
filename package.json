@@ -1,6 +1,6 @@
 {
   "name": "@souljs/request",
-  "version": "0.0.3",
+  "version": "0.0.1",
   "description": "A request library based on Axios",
   "homepage": "https://github.com/souljs/request",
   "bugs": {
@@ -34,17 +34,12 @@
   },
   "scripts": {
     "build": "tsdown",
-    "cleanup": "soy cleanup",
-    "commit": "soy git-commit",
-    "commit:zh": "soy git-commit -l=zh-cn",
     "lint": "oxlint --fix",
     "fmt": "oxfmt",
     "prepare": "simple-git-hooks",
     "publish-pkg": "pnpm -r publish --access public",
-    "release": "soy release",
     "stub": "pnpm -r run stub",
-    "typecheck": "tsc --noEmit --skipLibCheck",
-    "upkg": "soy ncu"
+    "typecheck": "tsc --noEmit --skipLibCheck"
   },
   "dependencies": {
     "axios": "^1.13.6",
@@ -52,7 +47,6 @@
     "qs-esm": "^7.0.3"
   },
   "devDependencies": {
-    "@soybeanjs/cli": "1.7.1",
     "@types/node": "25.5.0",
     "lint-staged": "16.4.0",
     "oxfmt": "^0.41.0",
